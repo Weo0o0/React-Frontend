@@ -8,8 +8,9 @@ export function parseServerDate(iso) {
     return new Date(hasZone ? iso : `${iso}Z`);
 }
 
+// src/utils/date.js 파일을 수정 
 export function formatDate(iso) {
-    // if (!iso) return '-';
-    if (!iso) return "없음";
+    if (!iso) return '-';
+    // if (!iso) return "없음";
     return dateFormat.format(parseServerDate(iso));
 }
